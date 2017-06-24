@@ -1,4 +1,4 @@
-**1**. Supported SPARQL operators in Strider**:
+**1**. **Supported SPARQL operators in Strider**:
 
 
 
