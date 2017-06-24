@@ -1,4 +1,7 @@
 **1**. **Supported SPARQL operators in Strider**
+* Supported Query Types:
+  - SELECT, CONSTRUCT, ASK
+
 * Supported Ops: 
   - PROJECTION, JOIN, OPTIONAL(LEFT-JOIN), BGP, UNION, FILTER, DISTINCT
 
