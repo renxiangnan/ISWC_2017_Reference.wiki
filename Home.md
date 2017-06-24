@@ -1,4 +1,4 @@
-**1**. **Supported SPARQL operators in Strider**:
+**1**. **Supported SPARQL operators in Strider**
 
 * Supported Ops: 
   - PROJECTION, JOIN, OPTIONAL(LEFT-JOIN), BGP, UNION, FILTER, DISTINCT
@@ -9,10 +9,10 @@
 * The implementations of other operators are in progress.
 
 
-**2**. **The statistics gathering for Cardinality/Selectivity estimation**:
+**2**. **The statistics gathering for Cardinality/Selectivity estimation**
 
 
-**3**. **The accepted demo paper on VLDB demo 2017**:
+**3**. **The accepted demo paper on VLDB demo 2017**
 
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"** 
   - This paper gives a more general view on Strider. It consists of the introductions on two principal features:    **Adaptive Query Processing** and **Reasoning Support**. You can download the paper here:
