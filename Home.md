@@ -2,7 +2,7 @@
 
 Supported Ops: PROJECTION, JOIN, OPTIONAL(LEFT-JOIN), BGP, UNION, FILTER, DISTINCT
 
-    -Supported Exprs: 
+    Supported Exprs: 
 
 
 **2**. **The accepted demo paper on VLDB demo 2017**:
