@@ -17,3 +17,4 @@
     https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
 
 **4**. **Enlarged evaluation figures in the paper**
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/Strider.png)
