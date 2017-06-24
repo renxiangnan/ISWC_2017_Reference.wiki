@@ -18,3 +18,6 @@
 
 **4**. **Enlarged figures in the paper**
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/Strider.png)
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/3.png)
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/4.png)
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/5.png)
