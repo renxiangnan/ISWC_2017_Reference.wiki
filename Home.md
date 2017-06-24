@@ -22,5 +22,9 @@
 
 * **Figure 7(a):**
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/3.png)
+
+* **Figure 7(b):**
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/4.png)
+
+* **Figure 8:**
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/5.png)
