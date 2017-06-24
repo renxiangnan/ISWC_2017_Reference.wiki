@@ -4,7 +4,7 @@
   - PROJECTION, JOIN, OPTIONAL(LEFT-JOIN), BGP, UNION, FILTER, DISTINCT
 
 * Supported Exprs (in FILTER, PROJECTION, etc): 
-  - LogicalAdd, Bound, Equals, NotEquals, ExprVar, GreaterThan, GreaterThanOrEqual, LessThan, LessThanOrEqual, NodeValue,  LogicalOr
+  - LogicalAnd, LogicalOr, Bound, LogicalNot, Equals, NotEquals, ExprVar, GreaterThan, GreaterThanOrEqual, LessThan, LessThanOrEqual, NodeValue
 
 * The implementations of other operators are in progress.
 
