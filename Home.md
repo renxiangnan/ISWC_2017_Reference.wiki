@@ -1,8 +1,10 @@
 **1**. **Supported SPARQL operators in Strider**:
 
-    Supported Ops: PROJECTION, JOIN, OPTIONAL(LEFT-JOIN), BGP, UNION, FILTER, DISTINCT
+    Supported Ops: 
+    PROJECTION, JOIN, OPTIONAL(LEFT-JOIN), BGP, UNION, FILTER, DISTINCT
 
-    Supported Exprs (in FILTER, PROJECTION, etc): ADD, LOGICAL_AND, BOUND, EQUALS, EXPR_VAR, GREATER_THAN, 
+    Supported Exprs (in FILTER, PROJECTION, etc): 
+    ADD, LOGICAL_AND, BOUND, EQUALS, EXPR_VAR, GREATER_THAN, 
 
 
 **2**. **The accepted demo paper on VLDB demo 2017**:
