@@ -4,7 +4,7 @@
   - PROJECTION, JOIN, OPTIONAL(LEFT-JOIN), BGP, UNION, FILTER, DISTINCT
 
 * Supported Exprs (in FILTER, PROJECTION, etc): 
-  - ADD, LOGICAL_AND, BOUND, EQUALS, EXPR_VAR, GREATER_THAN, GREATER_THAN_OR_EQUAL
+  - Add, logicalAdd, Boun, Equals, ExprVar, GreaterThan, GreaterThanOrEqual, LessThan, LessThanOrEqual
 
 
 **2**. **The accepted demo paper on VLDB demo 2017**:
