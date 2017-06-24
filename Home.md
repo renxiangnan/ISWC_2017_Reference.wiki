@@ -15,4 +15,4 @@
   - This paper gives a more general view on Strider. It consists of the introductions on two principal features:    Adaptive Query Processing and Reasoning Support.   
     https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
 
-     - This paper gives a more general view on Strider. It consists of the introductions on two principal features: Adaptive Query Processing and Reasoning Support.
+
