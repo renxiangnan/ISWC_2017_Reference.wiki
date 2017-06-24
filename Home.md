@@ -17,7 +17,10 @@
     https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
 
 **4**. **Enlarged figures in the paper**
+* Strider Architecture: 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/Strider.png)
+
+* Figure 7(a):
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/3.png)
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/4.png)
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/5.png)
