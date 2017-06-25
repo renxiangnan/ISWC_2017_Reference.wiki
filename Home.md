@@ -84,11 +84,13 @@ After the path cover is found, we start the query plan generation by locating th
 Generally Forward and Backward use the same query plan generation strategy. The only difference is Forward uses statistics in current window and backward uses the statistic of previous window to estimate the next window. 
 
     + The two main drawback for the Forward is that **(1)** the system has to **cut** the query execution pipeline, which increases the overhead for job submission and job scheduling on the master node. **This overhead can be roughly explained as**:
-Spark (or other master-slave type computing framework) uses master node to submit new job and compute the optimal locality for each job (or "task"). A sequence of controlling messages will be sent to each worker node and feedback to the master node. Then the master node locally computes the optimal locality based on these feedbacks. **(2)** Since we cached intermediate results for each triple pattern, this will increase the GC pressure on master node and worker nodes. During a long time running, we observed untypical GC pause from time to time, which sharply declines the performance.  
+Spark (or other master-slave type computing framework) uses master node to submit new job and compute the optimal locality for each job (or "task"). A sequence of controlling messages will be sent to each worker node and feedback to the master node. Then the master node locally computes the optimal locality based on these feedbacks. **(2)** Since we cached intermediate results for each triple pattern, this will increase the GC pressure on master node and worker nodes. During a long time running, we observed untypical GC pause from time to time, which sharply declines the performance. In summary, Forward uses more accurate statistics, but also increases additional overhead for query plan generation.
 
-    + Backward 
+    + Backward does not includes the overhead for query plan generation. However, it uses previous statistics to estimate query plan for current window. 
 
+    + The Forward and Backward are complement to each others.
 
+  
 ## **Part 4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"**  You can download here https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
   + This paper gives a more general view on Strider. It consists of the introductions on two principal features:    **Adaptive Query Processing** and **Reasoning Support**.
