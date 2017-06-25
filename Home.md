@@ -1,7 +1,8 @@
 **We lists the information for the common questions as follow**
 
-<font color="red">This is some text!</font>
-
+```css
+   // code for coloring
+```
 **1** **Supported SPARQL operators in Strider**
 * Supported Query Types:
   - SELECT, CONSTRUCT, ASK
