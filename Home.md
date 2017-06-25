@@ -1,5 +1,7 @@
 ### We list the information for the common questions as follow
 
+### **1. The meaning of **"BATCH"** and **"WINDOW"** in Strider**
+
 ### **2. Supported SPARQL operators in Strider**
 * Supported Query Types:
   + SELECT, CONSTRUCT, ASK
