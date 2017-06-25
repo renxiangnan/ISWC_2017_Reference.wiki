@@ -7,11 +7,11 @@
         DStream = {RDD1, RDD2, RDD3}, 
         timestamp_RDD1 = [t0, t1], 
         timestamp_RDD2 = [t1, t2], 
-        timestamp_RDD3 = [t3, t4].
+        timestamp_RDD3 = [t2, t3].
 
-* Here, the **WINDOW = T_window** works as the **RANGE** keyword in C-SPARQL, it means returns a segment of DStream for the last T_window seconds (or millisecond, etc) in the buffer, i.e. T_window = t4 -t0. **BATCH** defines the time interval for each RDD. If **BATCH = T_batch**, i.e.:
+* Here, the **WINDOW = T_window** works as the **RANGE** keyword in C-SPARQL, it means returns a segment of DStream for the last T_window seconds (or millisecond, etc) in the buffer, i.e. T_window = t3 -t0. **BATCH** defines the time interval for each RDD. If **BATCH = T_batch**, i.e.:
 
-        T_batch = t1 - t0 = t2 - t1 = t3 - t2 = t4 - t3
+        T_batch = (t1 - t0) = (t2 - t1) = (t3 - t2)
 
 * The following picture is officially given by Spark web site http://spark.apache.org/docs/latest/streaming-programming-guide.html, which may help to illustrate the difference between **the BATCH of RDD** and the **WINDOW of DStream**.
 
