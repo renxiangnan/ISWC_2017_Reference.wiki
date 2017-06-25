@@ -95,8 +95,9 @@ Spark (or other master-slave type computing framework) uses master node to submi
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"**  You can download here https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
   + This paper gives a more general view on Strider. It consists of the introductions on two principal features:    **Adaptive Query Processing** and **Reasoning Support**.
   + The stream reasoning (RDFS) is already supported in Strider, we decide to release the code in our GitHub and present this part on the conference if the paper is accepted.
-  + The reasoning functionality is based on our previous work, please check this paper https://pdfs.semanticscholar.org/05e1/193184bb7f0cb37c483f98941d63d55503dc.pdf , published on IEEE Big Data 2015.
-scheme for large RDF graphs
+  + The basic idea for stream reasoning in Strider is extended from our previous work **LiteMat: a scalable, cost-efficient inference encoding
+scheme for large RDF graphs**, please check this paper here https://pdfs.semanticscholar.org/05e1/193184bb7f0cb37c483f98941d63d55503dc.pdf , published on IEEE Big Data 2015.
+scheme for large RDF graphs. 
 
 ## **5**. **Enlarged figures in the paper**
 * **Strider Architecture:** 
