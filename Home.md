@@ -13,7 +13,7 @@
 * Aggregations are about to enter the testing stage, the implementations of other operators are in progress.
 
 
-### **2. The statistics gathering for Cardinality/Selectivity estimation**
+### **2. The statistics gathering for cardinality/selectivity estimation**
 
 This document (a link here) mainly explains:
  * How we collect the statistic information.
