@@ -34,6 +34,7 @@
 ### **3. The statistics gathering for cardinality/selectivity estimation**
 
 We edit a short document here (a link here) to mainly explain:
+ * The query execution pipeline.
  * How we collect the statistic information.
  * Why we need to distinguish **forward** and **backward**, what is the difference between them, how the performance impacts come.
 
