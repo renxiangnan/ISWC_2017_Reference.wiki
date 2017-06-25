@@ -39,8 +39,8 @@ We edit a short document here (a link here) to mainly explain:
 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_1.png)
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
-![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3.png)
-![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_4.png)
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_4_1.png)
 
 
 ### **4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
