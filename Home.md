@@ -1,11 +1,11 @@
 * ## We thanks again for all reviewers who can spend their valuable time to read this page.
 
 * ## This page contains 5 parts which can be summarized as follow:
-     + Part1: The meanings of "BATCH" and "WINDOW" in Strider.
-     + Part2: Supported SPARQL operators in Strider.
-     + Part3: More details about The statistics gathering and query plan generation.
-     + Part4: The meanings of "BATCH" and "WINDOW" in Strider.
-     + Part5: The meanings of "BATCH" and "WINDOW" in Strider.
+     + **Part1:** The meanings of "BATCH" and "WINDOW" in Strider.
+     + **Part2:** Supported SPARQL operators in Strider.
+     + **Part3:** More details about The statistics gathering and query plan generation.
+     + **Part4:** The meanings of "BATCH" and "WINDOW" in Strider.
+     + **Part5:** The meanings of "BATCH" and "WINDOW" in Strider.
 
 
 
