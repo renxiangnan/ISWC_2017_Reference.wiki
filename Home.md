@@ -1,5 +1,5 @@
-### We add the information for the common questions in the paper reviews as follow.  
-### We thanks again for all reviewers who can spend your valuable time to read this page.
+## We add the information for the common questions in the paper reviews as follow.  
+## We thanks again for all reviewers who can spend your valuable time to read this page.
 
 ### **1. The meaning of **"BATCH"** and **"WINDOW"** in Strider**
 * In Spark, the basic data abstraction is called RDD (Resilient Distributed Datasets), which is a distributed, fault-tolerant collection. In Spark Streaming, the streaming model is represented a **sequence of RDD**, namely DStream (Discretised Stream). I.e., DStream = Seq[RDD]. Each RDD is assigned with an interval of timestamp, e.g., an input DStream:
@@ -31,12 +31,14 @@
 * Aggregations are about to enter the testing phase, the implementations of other operators are in progress.
 
 
-### **3. The statistics gathering for cardinality/selectivity estimation**
+### **3. The statistics gathering for cardinality/selectivity estimation and query plan generation**
 
 We edit a short document here (a link here) to mainly explain:
  * The query execution pipeline.
  * How we collect the statistic information.
  * Why we need to distinguish **forward** and **backward**, what is the difference between them, how the performance impacts come.
+
+
 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_1.png)
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
