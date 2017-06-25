@@ -1,4 +1,4 @@
-###We lists the information for the common questions as follow
+###We lists the information for the common questions as follow###
 
 **1** **Supported SPARQL operators in Strider**
 * Supported Query Types:
