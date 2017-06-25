@@ -5,7 +5,7 @@
      + **Part2:** Supported SPARQL operators in Strider.
      + **Part3:** More details about The statistics gathering and query plan generation.
      + **Part4:** A general view about stream reasoning support in Strider. Our accepted paper on VLDB demo 2017 is provided.
-     + **Part5:** The meanings of "BATCH" and "WINDOW" in Strider.
+     + **Part5:** Some enlarged figures.
 
 
 
