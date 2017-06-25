@@ -47,19 +47,17 @@ We edit a short document here (a link here) to mainly explain:
  * How we collect the statistic information.
  * Why we need to distinguish **forward** and **backward**, what is the difference between them, how the performance impacts come.
 
- * **Figure 1: UCG creation**.
+ * **Setp 1: UCG creation**.
    + Once an input query is initailized, we parse the query and reconstruct its corresponding UCG graph. This step is done by only one time, i.e. at query compiled time.
 
-![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_1.png)
 
+ * **Step 2: Collect the statistic on each triple pattern and initialize the weight of vertex in UCG**.
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
 
- * **Step 1: Collect the statistic on each triple pattern and initialize the weight of vertex in UCG**.
    + Since the triple patterns are located at the bottom of the query plan (algebra tree), and query evaluation is performed in a bottom-up fashion, so we start the query evaluation by computing the selection of each triple pattern 
 tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of tp_i will be cached in the memory. The **cardinality**, or let's say the **statistic gathering** is obtained by the "count" action, which returns the number of rows for each triple pattern.
 
    + Please note that, the "count" operation is an "action" in Spark, which causes data shuffling (each worker node returns a trace of monitoring to the driver, and the driver sums them up). The "action" will **cut** the query execution pipline (or DAG in Spark) and **derives new Spark job submission**. **In summary, on start computing each triple pattern, once the statistic (cardinality) is collected, we temporally stop the query execution.**
-
-![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
 
 
  * **Step 3: Edge weight initialization and path cover finding in UCG**.
