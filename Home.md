@@ -8,7 +8,7 @@
         timestamp_RDD2 = [t1, t2], 
         timestamp_RDD3 = [t3, t4].
 
-Here, the **"WINDOW = T"** works as the "RANGE" keyword in C-SPARQL, it means initialise a segment of DStream for the last T seconds (or millisecond, etc). T = t4 -t1. **"BATCH"** defines the time interval for each RDD. If **"BATCH = T'"**
+Here, the **WINDOW = T** works as the "RANGE" keyword in C-SPARQL, it means initialise a segment of DStream for the last T seconds (or millisecond, etc). T = t4 -t1. **"BATCH"** defines the time interval for each RDD. If **BATCH = T'**
 
 ### **2. Supported SPARQL operators in Strider**
 * Supported Query Types:
