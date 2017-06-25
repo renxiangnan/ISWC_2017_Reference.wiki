@@ -1,7 +1,7 @@
 ### We list the information for the common questions as follow
 
 ### **1. The meaning of **"BATCH"** and **"WINDOW"** in Strider**
-* In Spark, the basic data abstraction is call RDD (Resilient Distributed Datasets), which is a distributed, fault-tolerant collection. In Spark Streaming, the streaming model is represented a sequence of RDD, namely DStream (Discretised Stream). I.e., DStream = Seq[RDD]. Each RDD is assigned with an interval of timestamp, e.g.:
+* In Spark, the basic data abstraction is call RDD (Resilient Distributed Datasets), which is a distributed, fault-tolerant collection. In Spark Streaming, the streaming model is represented a sequence of RDD, namely DStream (Discretised Stream). I.e., DStream = Seq[RDD]. Each RDD is assigned with an interval of timestamp, e.g., for an input DStream:
 
         DStream = {RDD1, RDD2, RDD3}, 
         timestamp_RDD1 = [t0, t1], 
