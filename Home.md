@@ -40,7 +40,7 @@
 * Aggregations are about to enter the testing phase, the implementations of other operators are in progress.
 
 
-## **Part 3. More details about The statistics gathering and query plan generation**
+## **Step 1. More details about The statistics gathering and query plan generation**
 
 We edit a short document here (a link here) to mainly explain:
  * The query execution pipeline.
@@ -53,7 +53,7 @@ We edit a short document here (a link here) to mainly explain:
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_1.png)
 
 
- * **Figure 2: Collect the statistic on each triple pattern and initialize the weight of vertex in UCG**.
+ * **Step 1: Collect the statistic on each triple pattern and initialize the weight of vertex in UCG**.
    + Since the triple patterns are located at the bottom of the query plan (algebra tree), and query evaluation is performed in a bottom-up fashion, so we start the query evaluation by computing the selection of each triple pattern 
 tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of tp_i will be cached in the memory. The **cardinality**, or let's say the **statistic gathering** is obtained by the "count" action, which returns the number of rows for each triple pattern.
 
@@ -62,7 +62,7 @@ tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
 
 
- * **Figure 3: Edge weight initialization and path cover finding in UCG**.
+ * **Step 3: Edge weight initialization and path cover finding in UCG**.
    + Once the weight of vertex is initialized, the weight of edge is infered from its two vertices. The idea to estimate the selectivty of each edge is inspired by these two papers: (1) "Scalable Join Processing on Very Large RDF Graphs" and (2) "Characteristic sets: Accurate cardinality estimation for RDF queries with multiple joins". Please understant that we could not provide the detailed proof step by step, since in such short time, it is too long to edit this. Notice that the edge represents a join between two triple patterns. Here, we distinguish three types of edges and give the formular we use in Strider for each of them:
 
       - **Type 1**. The edge of star join with unbounded object (i.e. the object is a variable).
@@ -78,7 +78,7 @@ tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
 
 
- * **Figure 4: Query plan generation**.
+ * **Step 4: Query plan generation**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_4_1.png)
 
 
