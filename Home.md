@@ -38,7 +38,7 @@ We edit a short document here (a link here) to mainly explain:
  * Why we need to distinguish **forward** and **backward**, what is the difference between them, how the performance impacts come.
 
 
-### **4. The accepted demo paper on VLDB demo 2017 (to appear)**
+### **4. General illustration about **reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"** 
   + This paper gives a more general view on Strider. It consists of the introductions on two principal features:    **Adaptive Query Processing** and **Reasoning Support**. You can download the paper here:
     https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
