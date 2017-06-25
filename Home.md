@@ -1,7 +1,7 @@
 **We lists the information for the common questions as follow**
 
 ```css
-   // code for coloring
+    code for coloring
 ```
 **1** **Supported SPARQL operators in Strider**
 * Supported Query Types:
