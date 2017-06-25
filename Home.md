@@ -13,6 +13,10 @@ Here, the **WINDOW = T_window** works as the **RANGE** keyword in C-SPARQL, it m
 
         T_batch = t1 - t0 = t2 - t1 = t3 - t2 = t4 - t3
 
+The following picture is officially given by Spark web site http://spark.apache.org/docs/latest/streaming-programming-guide.html, which may help to illustrate the difference between **the BATCH of RDD** and the **WINDOW of DStream**.
+
+![](http://spark.apache.org/docs/latest/img/streaming-dstream-window.png)
+
 ### **2. Supported SPARQL operators in Strider**
 * Supported Query Types:
   + SELECT, CONSTRUCT, ASK
