@@ -55,7 +55,7 @@ We edit a short document here (a link here) to mainly explain:
 
  * **Figure 2: Collect the statistic on each triple pattern and initialize the weight of vertex in UCG**.
    + Since the triple patterns are located at the bottom of the query plan (algebra tree), and query evaluation is performed in a bottom-up fashion, so we start the query evaluation by computing the selection of each triple pattern 
-tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of tp_i will be cached in the memory. The cardinality is obtained by the "count" action, which returns the number of rows for each triple pattern.
+tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of tp_i will be cached in the memory. The **cardinality**, or let's say the **statistic gathering** is obtained by the "count" action, which returns the number of rows for each triple pattern.
 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
