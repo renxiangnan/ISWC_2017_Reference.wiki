@@ -63,6 +63,8 @@ tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of
 
 
  * **Figure 3: Edge weight initialization and path cover finding in UCG**.
+   + Once the weight of vertex is initialized, the weight of edge is infered from its two vertices. Notice that the edge represents a join between two triple patterns. Here, we distinguish three types of edges:
+      - The edge 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
 
 
