@@ -41,6 +41,7 @@
 
 
 ## **Step 1. More details about The statistics gathering and query plan generation**
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_1.png)
 
 We edit a short document here (a link here) to mainly explain:
  * The query execution pipeline.
