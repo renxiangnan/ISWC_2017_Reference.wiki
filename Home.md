@@ -15,6 +15,7 @@
 
 * The following picture is officially given by Spark web site http://spark.apache.org/docs/latest/streaming-programming-guide.html, which may help to illustrate the difference between **the BATCH of RDD** and the **WINDOW of DStream**.
 
+![](http://spark.apache.org/docs/latest/img/streaming-dstream.png)
 ![](http://spark.apache.org/docs/latest/img/streaming-dstream-window.png)
 
 ### **2. Supported SPARQL operators in Strider**
