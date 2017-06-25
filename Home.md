@@ -67,6 +67,8 @@ tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of
       - The edge of star join with unbounded object (i.e. the object is a variable).
       - The edge of non-star join (i.e. the object is a constant).
       - Other types.
+The idea to estimate the selectivty of each edge is inspired by these two papers: (1) "Scalable Join Processing on Very Large RDF Graphs" and (2) "Characteristic sets: Accurate cardinality estimation for RDF queries with multiple joins".
+
 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
 
