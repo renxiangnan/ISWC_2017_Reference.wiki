@@ -47,7 +47,8 @@ We edit a short document here (a link here) to mainly explain:
  * How we collect the statistic information.
  * Why we need to distinguish **forward** and **backward**, what is the difference between them, how the performance impacts come.
 
-
+ * Figure 1: UCG creation.
+   + Once an input query is initailized, we parse the query and reconstruct its corresponding UCG graph. This step is done by only one time, i.e. at query compiled time.
 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_1.png)
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
