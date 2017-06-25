@@ -51,13 +51,17 @@ We edit a short document here (a link here) to mainly explain:
    + Once an input query is initailized, we parse the query and reconstruct its corresponding UCG graph. This step is done by only one time, i.e. at query compiled time.
 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_1.png)
+
+
+ * **Figure 2: Collect the statistic on each triple pattern and initialize the weight of vertex in UCG**.
+   + Once an input query is initailized, we parse the query and reconstruct its corresponding UCG graph. This step is done by only one time, i.e. at query compiled time.
+
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_4_1.png)
 
 
- * **Figure 2: Collect the statistic on each triple pattern and initialize the weight of vertex in UCG**.
-   + Once an input query is initailized, we parse the query and reconstruct its corresponding UCG graph. This step is done by only one time, i.e. at query compiled time.
+
 
 ## **Part 4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"**  You can download here https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
