@@ -78,7 +78,7 @@ Once the weight of UCG vertex is initialized, we apply Floyd-Warshall algorithm 
  * **Step 4: Query plan generation**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_4_1.png)
 
-After the path cover is found, in UCG, we start the query plan generation by locating the **access point**. The **access point** is choosen by picking the edge with maximum edge weight. 
+After the path cover is found, we start the query plan generation by locating the **access point**. The **access point** is choosen by picking the edge with maximum edge weight. And it is regarded as the root node of the query plan. By recursively traverse the path, we generate our query plan in a top-down manner.
 
 
 
