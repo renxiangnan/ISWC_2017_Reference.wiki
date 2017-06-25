@@ -30,6 +30,12 @@ This document (a link here) mainly explains:
 * **Strider Architecture:** 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/Strider.png)
 
+* **Figure 5:**
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/THP2.png)
+
+* **Figure 6:**
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/LAT2.png)
+
 * **Figure 7(a):**
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/3.png)
 
