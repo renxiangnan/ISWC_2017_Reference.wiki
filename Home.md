@@ -8,7 +8,7 @@
 * Supported Exprs (in FILTER, PROJECTION, etc): 
   - LogicalAnd, LogicalOr, Bound, LogicalNot, Equals, NotEquals, GreaterThan, GreaterThanOrEqual, LessThan, LessThanOrEqual, NodeValue, ExprVar
 
-* The implementations of other operators are in progress.
+* Aggregations are about to enter the testing stage, the implementations of other operators are in progress.
 
 
 **2**. **The statistics gathering for Cardinality/Selectivity estimation**
