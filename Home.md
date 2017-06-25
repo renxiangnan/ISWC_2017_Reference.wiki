@@ -21,7 +21,7 @@
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"** 
   - This paper gives a more general view on Strider. It consists of the introductions on two principal features:    **Adaptive Query Processing** and **Reasoning Support**. You can download the paper here:
     https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
-  - The stream reasoning is already supported in Strider, we decide to release the code in our GitHub and present this part on the conference if the paper is accepted.
+  - The stream reasoning (RDFS) is already supported in Strider, we decide to release the code in our GitHub and present this part on the conference if the paper is accepted.
 
 **4**. **Enlarged figures in the paper**
 * **Strider Architecture:** 
