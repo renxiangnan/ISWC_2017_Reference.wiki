@@ -16,6 +16,10 @@
 
 **2**. **The statistics gathering for Cardinality/Selectivity estimation**
 
+This document (a link here) mainly explains:
+ * How we collect the statistic information.
+ * Why we need to distinguish forward and backward, what is the difference between them, how the performance impacts come.
+
 
 **3**. **The accepted demo paper on VLDB demo 2017**
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"** 
