@@ -33,7 +33,7 @@
 
 ### **3. The statistics gathering for cardinality/selectivity estimation**
 
-This document (a link here) mainly explains:
+We edit a short document here (a link here) to mainly explain:
  * How we collect the statistic information.
  * Why we need to distinguish **forward** and **backward**, what is the difference between them, how the performance impacts come.
 
