@@ -64,7 +64,7 @@ tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of
  * **Step 3: Edge weight initialization and path cover finding in UCG**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
 
-   + Once the weight of vertex is initialized, the weight of edge is infered from its two vertices. The idea to estimate the selectivty of each edge is inspired by these two papers: (1) "Scalable Join Processing on Very Large RDF Graphs" and (2) "Characteristic sets: Accurate cardinality estimation for RDF queries with multiple joins". Please understant that we could not provide the detailed proof step by step, since in such short time, it is too long to edit this. Notice that the edge represents a join between two triple patterns. Here, we distinguish three types of edges and give the formular we use in Strider for each of them:
+   + Once the weight of vertex is initialized, the weight of edge is infered from its two vertices. The idea to estimate the selectivty of each edge is inspired by these two papers: (1) "Scalable Join Processing on Very Large RDF Graphs" and (2) "Characteristic sets: Accurate cardinality estimation for RDF queries with multiple joins". Please understant that we could not provide the detailed proof step by step, since in such a short time, it is too long to edit this. Notice that the edge represents a join between two triple patterns. Here, we distinguish three types of edges and give the formular we use in Strider for each of them:
 
       - **Type 1**. The edge of star join with unbounded object (i.e. the object is a variable).
          Card = Lambda * Card(vertex1)/lambda * Card(vertex2)/lambda . Lambda equals to the minimum triple pattern's cardinality for current Star triple pattern group.
@@ -73,11 +73,12 @@ tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of
       - **Type 3**. Other types. 
          Card = Min (Card(vertex1), Card(vertex2))
 
-
+Once the weight of UCG vertex is initialized, we apply Floyd-Warshall algorithm to find the possible path cover in UCG.
 
  * **Step 4: Query plan generation**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_4_1.png)
 
+After the path cover is found, in UCG, we start the query plan generation by locating the **access point**. The **access point** is choosen by picking the edge with maximum edge weight. 
 
 
 
