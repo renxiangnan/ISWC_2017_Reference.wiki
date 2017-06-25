@@ -83,9 +83,10 @@ After the path cover is found, we start the query plan generation by locating th
  * **The reason why we distinguish Forward and Backward**.
 Generally Forward and Backward use the same query plan generation strategy. The only difference is Forward uses statistics in current window and backward uses the statistic of previous window to estimate the next window. 
 
-    + The main problem for the Forward is that the system has to **cut** the query execution pipeline, which increases the overhead for job submission and job scheduling on the master node. **This overhead can be roughly as**:
-Spark (or other master-slave type computing framework) uses master node to submit new job and compute the optimal locality for each job (or "task"). A sequence of controlling messages will be sent to each worker node and feedback to the master node, so 
- 
+    + The two main problem for the Forward is that **(1)** the system has to **cut** the query execution pipeline, which increases the overhead for job submission and job scheduling on the master node. **This overhead can be roughly explained as**:
+Spark (or other master-slave type computing framework) uses master node to submit new job and compute the optimal locality for each job (or "task"). A sequence of controlling messages will be sent to each worker node and feedback to the master node. Then the master node locally computes the optimal locality based on these feedbacks. **(2)** Since we cached intermediate results for each triple pattern, this will increase the GC pressure on master node and worker nodes. During a long time running, we observed untypical GC pause from time to time, which sharply declines the performance.  
+
+    + Backward 
 
 
 ## **Part 4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
