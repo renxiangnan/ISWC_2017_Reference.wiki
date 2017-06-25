@@ -57,9 +57,12 @@ We edit a short document here (a link here) to mainly explain:
    + Since the triple patterns are located at the bottom of the query plan (algebra tree), and query evaluation is performed in a bottom-up fashion, so we start the query evaluation by computing the selection of each triple pattern 
 tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of tp_i will be cached in the memory. The **cardinality**, or let's say the **statistic gathering** is obtained by the "count" action, which returns the number of rows for each triple pattern.
 
-Please note that, the "count" operation is an "action" in Spark, which causes data shuffling (each worker node returns a trace of monitoring to the driver, and the driver sums them up). The "action" will **cut** the query execution pipline (or DAG in Spark) and **derives Spark job submission**.   
+Please note that, the "count" operation is an "action" in Spark, which causes data shuffling (each worker node returns a trace of monitoring to the driver, and the driver sums them up). The "action" will **cut** the query execution pipline (or DAG in Spark) and **derives new Spark job submission**.   
 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
+
+
+ * **Figure 3: Edge weight initialization and path cover finding in UCG**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_4_1.png)
 
