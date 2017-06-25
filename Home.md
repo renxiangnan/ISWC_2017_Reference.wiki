@@ -1,5 +1,8 @@
 **We lists the information for the common questions as follow**
 
+```json
+   // code for coloring
+```
 
 **1** **Supported SPARQL operators in Strider**
 * Supported Query Types:
