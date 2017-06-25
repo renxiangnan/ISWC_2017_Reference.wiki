@@ -80,6 +80,12 @@ Once the weight of UCG vertex is initialized, we apply Floyd-Warshall algorithm 
 After the path cover is found, we start the query plan generation by locating the **access point**. The **access point** is choosen by picking the edge with maximum edge weight. And it is regarded as the root node of the query plan. By recursively traverse the path, we generate our query plan in a top-down manner.
 
 
+ * **The reason why we distinguish Forward and Backward**.
+Generally Forward and Backward use the same query plan generation strategy. The only difference is Forward uses statistics in current window and backward uses the statistic of previous window to estimate the next window. 
+
+The main problem for the Forward is that the system has to **cut** the query execution pipeline.
+ 
+
 
 ## **Part 4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"**  You can download here https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
