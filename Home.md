@@ -1,6 +1,6 @@
 ### We lists the information for the common questions as follow
 
-### **1** **Supported SPARQL operators in Strider**
+### **1. Supported SPARQL operators in Strider**
 * Supported Query Types:
   + SELECT, CONSTRUCT, ASK
 
@@ -13,14 +13,14 @@
 * Aggregations are about to enter the testing stage, the implementations of other operators are in progress.
 
 
-### **2**. **The statistics gathering for Cardinality/Selectivity estimation**
+### **2. The statistics gathering for Cardinality/Selectivity estimation**
 
 This document (a link here) mainly explains:
  * How we collect the statistic information.
  * Why we need to distinguish forward and backward, what is the difference between them, how the performance impacts come.
 
 
-### **3**. **The accepted demo paper on VLDB demo 2017**
+### **3. The accepted demo paper on VLDB demo 2017**
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"** 
   + This paper gives a more general view on Strider. It consists of the introductions on two principal features:    **Adaptive Query Processing** and **Reasoning Support**. You can download the paper here:
     https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
