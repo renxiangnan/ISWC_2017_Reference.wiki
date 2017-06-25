@@ -1,6 +1,8 @@
-## We add the information for the common questions in the paper reviews as follow. We thanks again for all reviewers who can spend your valuable time to read this page.
+## We thanks again for all reviewers who can spend your valuable time to read this page.
 
-## This page contains 5 sections which can be summarized as follow:
+## This page contains 5 parts which can be summarized as follow:
+    ### Part1: The meanings of "BATCH" and "WINDOW" in Strider.
+
 
 
 
