@@ -37,10 +37,6 @@ We edit a short document here (a link here) to mainly explain:
  * How we collect the statistic information.
  * Why we need to distinguish **forward** and **backward**, what is the difference between them, how the performance impacts come.
 
-![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_1.png)
-![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
-![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3.png)
-
 
 
 
