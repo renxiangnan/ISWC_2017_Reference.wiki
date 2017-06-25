@@ -1,7 +1,7 @@
-## We thanks again for all reviewers who can spend your valuable time to read this page.
+* ## We thanks again for all reviewers who can spend your valuable time to read this page.
 
-## This page contains 5 parts which can be summarized as follow:
- ### Part1: The meanings of "BATCH" and "WINDOW" in Strider.
+* ## This page contains 5 parts which can be summarized as follow:
+ * ### Part1: The meanings of "BATCH" and "WINDOW" in Strider.
 
 
 
