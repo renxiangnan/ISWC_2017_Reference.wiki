@@ -4,13 +4,13 @@
      + **Part1:** The meanings of "BATCH" and "WINDOW" in Strider.
      + **Part2:** Supported SPARQL operators in Strider.
      + **Part3:** More details about The statistics gathering and query plan generation.
-     + **Part4:** The meanings of "BATCH" and "WINDOW" in Strider.
+     + **Part4:** A general view about stream reasoning support in Strider. Our accepted paper on VLDB demo 2017 is provided.
      + **Part5:** The meanings of "BATCH" and "WINDOW" in Strider.
 
 
 
 
-## **1. The meaning of **"BATCH"** and **"WINDOW"** in Strider**
+## **Part 1. The meaning of **"BATCH"** and **"WINDOW"** in Strider**
 * In Spark, the basic data abstraction is called RDD (Resilient Distributed Datasets), which is a distributed, fault-tolerant collection. In Spark Streaming, the streaming model is represented a **sequence of RDD**, namely DStream (Discretised Stream). I.e., DStream = Seq[RDD]. Each RDD is assigned with an interval of timestamp, e.g., an input DStream:
 
         DStream = {RDD1, RDD2, RDD3}, 
@@ -27,7 +27,7 @@
 ![](http://spark.apache.org/docs/latest/img/streaming-dstream.png)
 ![](http://spark.apache.org/docs/latest/img/streaming-dstream-window.png)
 
-## **2. Supported SPARQL operators in Strider**
+## **Part 2. Supported SPARQL operators in Strider**
 * Supported Query Types:
   + SELECT, CONSTRUCT, ASK
 
@@ -40,7 +40,7 @@
 * Aggregations are about to enter the testing phase, the implementations of other operators are in progress.
 
 
-## **3. The statistics gathering for cardinality/selectivity estimation and query plan generation**
+## **Part 3. The statistics gathering for cardinality/selectivity estimation and query plan generation**
 
 We edit a short document here (a link here) to mainly explain:
  * The query execution pipeline.
@@ -57,7 +57,7 @@ We edit a short document here (a link here) to mainly explain:
 
 
 
-## **4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
+## **Part 4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"**  You can download here https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
   + This paper gives a more general view on Strider. It consists of the introductions on two principal features:    **Adaptive Query Processing** and **Reasoning Support**.
   + The stream reasoning (RDFS) is already supported in Strider, we decide to release the code in our GitHub and present this part on the conference if the paper is accepted.
