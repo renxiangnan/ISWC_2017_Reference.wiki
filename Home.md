@@ -67,6 +67,7 @@ tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of
       - The edge of star join with unbounded object (i.e. the object is a variable).
       - The edge of non-star join (i.e. the object is a constant).
       - Other types.
+
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
 
 
