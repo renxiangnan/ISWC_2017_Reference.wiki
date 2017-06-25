@@ -88,7 +88,7 @@ Spark (or other master-slave type computing framework) uses master node to submi
 
     + Backward does not includes the overhead for query plan generation. However, it uses previous statistics to estimate query plan for current window. 
 
-    + The Forward and Backward are complement to each others.
+    + Forward and Backward are complement to each others.
 
   
 ## **Part 4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
