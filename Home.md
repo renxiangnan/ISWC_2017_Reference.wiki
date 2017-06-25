@@ -1,7 +1,7 @@
 ## We add the information for the common questions in the paper reviews as follow.  
 ## We thanks again for all reviewers who can spend your valuable time to read this page.
 
-### **1. The meaning of **"BATCH"** and **"WINDOW"** in Strider**
+## **1. The meaning of **"BATCH"** and **"WINDOW"** in Strider**
 * In Spark, the basic data abstraction is called RDD (Resilient Distributed Datasets), which is a distributed, fault-tolerant collection. In Spark Streaming, the streaming model is represented a **sequence of RDD**, namely DStream (Discretised Stream). I.e., DStream = Seq[RDD]. Each RDD is assigned with an interval of timestamp, e.g., an input DStream:
 
         DStream = {RDD1, RDD2, RDD3}, 
@@ -18,7 +18,7 @@
 ![](http://spark.apache.org/docs/latest/img/streaming-dstream.png)
 ![](http://spark.apache.org/docs/latest/img/streaming-dstream-window.png)
 
-### **2. Supported SPARQL operators in Strider**
+## **2. Supported SPARQL operators in Strider**
 * Supported Query Types:
   + SELECT, CONSTRUCT, ASK
 
@@ -31,7 +31,7 @@
 * Aggregations are about to enter the testing phase, the implementations of other operators are in progress.
 
 
-### **3. The statistics gathering for cardinality/selectivity estimation and query plan generation**
+## **3. The statistics gathering for cardinality/selectivity estimation and query plan generation**
 
 We edit a short document here (a link here) to mainly explain:
  * The query execution pipeline.
@@ -48,12 +48,12 @@ We edit a short document here (a link here) to mainly explain:
 
 
 
-### **4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
+## **4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"**  You can download here https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
   + This paper gives a more general view on Strider. It consists of the introductions on two principal features:    **Adaptive Query Processing** and **Reasoning Support**.
   + The stream reasoning (RDFS) is already supported in Strider, we decide to release the code in our GitHub and present this part on the conference if the paper is accepted.
 
-### **5**. **Enlarged figures in the paper**
+## **5**. **Enlarged figures in the paper**
 * **Strider Architecture:** 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/Strider.png)
 
