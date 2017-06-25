@@ -1,8 +1,6 @@
 **We lists the information for the common questions as follow**
 
-```json
-   // code for coloring
-```
+- ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `#1589F0`
 
 **1** **Supported SPARQL operators in Strider**
 * Supported Query Types:
