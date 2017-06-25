@@ -43,14 +43,9 @@
 ## **Part 3. More details about The statistics gathering and query plan generation**
 ### We illustrate this part by a Forwad AQP example.
 
+ * **Setp 1: UCG creation**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_1.png)
 
-We edit a short document here (a link here) to mainly explain:
- * The query execution pipeline.
- * How we collect the statistic information.
- * Why we need to distinguish **forward** and **backward**, what is the difference between them, how the performance impacts come.
-
- * **Setp 1: UCG creation**.
    + Once an input query is initailized, we parse the query and reconstruct its corresponding UCG graph. This step is done by only one time, i.e. at query compiled time.
 
 
