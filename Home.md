@@ -28,13 +28,13 @@
 ![](http://spark.apache.org/docs/latest/img/streaming-dstream-window.png)
 
 ## **Part 2. Supported SPARQL operators in Strider**
-* Supported Query Types:
+* **Supported Query Types**:
   + SELECT, CONSTRUCT, ASK
 
-* Supported Ops: 
+* **Supported Ops**: 
   + PROJECTION, JOIN, OPTIONAL(LEFT-JOIN), BGP, UNION, FILTER, DISTINCT
 
-* Supported Exprs (in FILTER, PROJECTION, etc): 
+* **Supported Exprs (in FILTER, PROJECTION, etc)**: 
   + LogicalAnd, LogicalOr, Bound, LogicalNot, Equals, NotEquals, GreaterThan, GreaterThanOrEqual, LessThan, LessThanOrEqual, NodeValue, ExprVar
 
 * Aggregations are about to enter the testing phase, the implementations of other operators are in progress.
