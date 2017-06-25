@@ -83,7 +83,7 @@ After the path cover is found, we start the query plan generation by locating th
  * **The reason why we distinguish Forward and Backward**.
 Generally Forward and Backward use the same query plan generation strategy. The only difference is Forward uses statistics in current window and backward uses the statistic of previous window to estimate the next window. 
 
-The main problem for the Forward is that the system has to **cut** the query execution pipeline, which increases the overhead for job submission and job scheduling on the master node. **This overhead can be roughly as**:
+    +The main problem for the Forward is that the system has to **cut** the query execution pipeline, which increases the overhead for job submission and job scheduling on the master node. **This overhead can be roughly as**:
 Spark (or other master-slave type computing framework) uses master node to submit new job and compute the optimal locality for each job (or "task"). A sequence of controlling messages will be sent to each worker node and feedback to the master node, so 
  
 
