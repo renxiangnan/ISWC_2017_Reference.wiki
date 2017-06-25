@@ -54,7 +54,7 @@ We edit a short document here (a link here) to mainly explain:
 
 
  * **Figure 2: Collect the statistic on each triple pattern and initialize the weight of vertex in UCG**.
-   + Once an input query is initailized, we parse the query and reconstruct its corresponding UCG graph. This step is done by only one time, i.e. at query compiled time.
+   + Since the triple patterns are located at the bottom of the query plan (algebra tree), and query evaluation is performed in a bottom-up fashion, so we start the query evaluation by computing the selection of each triple pattern $tp_i$ the calculation of each triple pattern 
 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
