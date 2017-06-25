@@ -1,4 +1,4 @@
-### We list the information for the common questions as follow.  
+### We add the information for the common questions in the paper reviews as follow.  
 ### We thanks again for all reviewers who can spend your valuable time to read this page.
 
 ### **1. The meaning of **"BATCH"** and **"WINDOW"** in Strider**
