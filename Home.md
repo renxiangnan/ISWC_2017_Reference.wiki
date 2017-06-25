@@ -9,7 +9,7 @@
         timestamp_RDD2 = [t1, t2], 
         timestamp_RDD3 = [t2, t3].
 
-* Here, the **WINDOW = T_window** works as the **RANGE** keyword in C-SPARQL, it means returns a segment of DStream for the last T_window seconds (or millisecond, etc) in the buffer, i.e. T_window = t3 -t0. **BATCH** defines the time interval for each RDD. If **BATCH = T_batch**, i.e.:
+* Here, the **WINDOW = T_window** works as the **RANGE** keyword in C-SPARQL, it means returns a segment of DStream for the last T_window seconds (or millisecond, etc) in the buffer, i.e. T_window = t3 -t0, the system accumulates the input data stream from t0 to t3. **BATCH** defines the time interval for each RDD. If **BATCH = T_batch**, the system periodically accumulate the input data stream with a time duration of T_batch, then encapsulate all the RDDs as DStream, i.e.:
 
         T_batch = (t1 - t0) = (t2 - t1) = (t3 - t2)
 
