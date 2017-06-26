@@ -40,7 +40,7 @@
 * Aggregations are about to enter the testing phase, the implementations of other operators are in progress.
 
 
-## **Part 3. More details about The statistics gathering and query plan generation**
+## **Part 3. More details about the statistics gathering and query plan generation**
 ### We illustrate this part by a Forwad AQP example.
 
  * **Setp 1: UCG creation**.
