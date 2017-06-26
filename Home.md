@@ -72,7 +72,7 @@ tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of
 
 Once the weight of UCG vertex is initialized, we apply Floyd-Warshall algorithm to find the possible path cover in UCG.
 
-
+[comment]: <> (ff)
 
  * **Step 4: Query plan generation**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_4_1.png)
