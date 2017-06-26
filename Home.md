@@ -1,9 +1,9 @@
-* ## We thanks again for all reviewers who can spend their valuable time to read this page.
+* ## We thank all reviewers for spending their valuable time to read this page.
 
 * ## This page contains 5 parts which can be summarized as follow:
      + **Part1:** The semantics of "BATCH" and "WINDOW" in Strider.
      + **Part2:** Supported SPARQL operators in Strider.
-     + **Part3:** More details about The statistics gathering and query plan generation.
+     + **Part3:** Details on statistics gathering and query plan generation.
      + **Part4:** A general view about stream reasoning support in Strider. Our accepted paper on VLDB demo 2017 is provided.
      + **Part5:** Some enlarged figures.
 
@@ -11,14 +11,14 @@
 
 
 ## **Part 1. The meaning of **"BATCH"** and **"WINDOW"** in Strider**
-* In Spark, the basic data abstraction is called RDD (Resilient Distributed Datasets), which is a distributed, fault-tolerant collection. In Spark Streaming, the streaming model is represented a **sequence of RDD**, namely DStream (Discretised Stream). I.e., DStream = Seq[RDD]. Each RDD is assigned with an interval of timestamp, e.g., an input DStream:
+* In Spark, the basic data abstraction is called RDD (Resilient Distributed Datasets), which is a distributed, fault-tolerant collection. In Spark Streaming, the streaming model is represented as **sequence of RDD**, namely DStream (Discretised Stream). I.e., DStream = Seq[RDD]. Each RDD is assigned a timestamp interval, e.g., an input DStream, and contains data form that interval:
 
         DStream = {RDD1, RDD2, RDD3}, 
         timestamp_RDD1 = [t0, t1], 
         timestamp_RDD2 = [t1, t2], 
         timestamp_RDD3 = [t2, t3].
 
-* Here, the **WINDOW = T_window** works as the **RANGE** keyword in C-SPARQL, it means returns a segment of DStream for the last T_window seconds (or millisecond, etc) in the buffer, i.e. T_window = t3 -t0, the system accumulates the input data stream from t0 to t3. **BATCH** defines the time interval for each RDD. If **BATCH = T_batch**, the system periodically accumulate the input data stream with a time duration of T_batch, then encapsulate all the RDDs as DStream, i.e.:
+* In Strider, the **WINDOW = T_window** works as the **RANGE** keyword in C-SPARQL, it means returns a segment of DStream for the last T_window seconds (or millisecond, etc) in the buffer, i.e. T_window = t3 -t0, the system accumulates the input data stream from t0 to t3. **BATCH** defines the time interval for each RDD. If **BATCH = T_batch**, the system periodically accumulate the input data stream with a time duration of T_batch, then encapsulate all the RDDs as DStream, i.e.:
 
         T_batch = (t1 - t0) = (t2 - t1) = (t3 - t2)
 
