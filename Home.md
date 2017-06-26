@@ -40,51 +40,51 @@
 * Aggregations are about to enter the testing phase, the implementations of other operators are in progress.
 
 
-## **Part 3. More details about the statistics gathering and query plan generation**
-### We illustrate this part by a Forwad AQP example.
+## **Part 3. Details on statistics gathering and query plan generation**
+### We illustrate this part with a Forwad AQP example.
 
  * **Setp 1: UCG creation**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_1.png)
 
-   + Once an input query is initailized, we parse the query and reconstruct its corresponding UCG graph. This step is done by only one time, i.e. at query compiled time.
+   + Once an input query is initialized, we parse the query and reconstruct its corresponding UCG graph. This step is done by only once per query, i.e. at query compiled time.
 
 
  * **Step 2: Collect the statistic on each triple pattern and initialize the weight of vertex in UCG**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_2.png)
 
-   + Since the triple patterns are located at the bottom of the query plan (algebra tree), and query evaluation is performed in a bottom-up fashion, so we start the query evaluation by computing the selection of each triple pattern 
-tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of tp_i will be cached in the memory. The **cardinality**, or let's say the **statistic gathering** is obtained by the "count" action, which returns the number of rows for each triple pattern.
+   + Since the triple patterns are located at the bottom of the query plan (algebra tree), and query evaluation is performed in a bottom-up fashion, we start the query evaluation by computing the selection of each triple pattern 
+tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of tp_i are cached main memory. The **cardinality**, or let's say the **statistic gathering** is obtained by the "count" action, which returns the number of rows for each triple pattern.
 
-   + Please note that, the "count" operation is an "action" in Spark, which causes data shuffling (each worker node returns a trace of monitoring to the driver, and the driver sums them up). The "action" will **cut** the query execution pipline (or DAG in Spark) and **derives new Spark job submission**. **In summary, on start computing each triple pattern, once the statistic (cardinality) is collected, we temporally stop the query execution.**
+   + Please note that, the "count" operation is an "action" in Spark, which causes data shuffling (each worker node returns a trace of monitoring to the driver, and the driver sums them up). The "action" will **cut** the query execution pipline (or DAG in Spark) and **derives new Spark job submission**. **In summary, on starting the computation of each triple pattern, once the statistic (cardinality) is collected, we temporally stop the query execution.**
 
 
  * **Step 3: Edge weight initialization and path cover finding in UCG**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
 
-   + Once the weight of vertex is initialized, the weight of edge is infered from its two vertices. The idea to estimate the selectivty of each edge is inspired by these two papers: (1) "Scalable Join Processing on Very Large RDF Graphs" and (2) "Characteristic sets: Accurate cardinality estimation for RDF queries with multiple joins". For more details, please check our code source and our submitted paper. Once the weight of UCG vertex is initialized, we apply Floyd-Warshall algorithm to find the possible path cover in UCG.
+   + Once the weight of each vertex is initialized, the weight of each edge is infered from its two vertices. The idea to estimate the selectivty of each edge is inspired by these two papers: (1) "Scalable Join Processing on Very Large RDF Graphs" and (2) "Characteristic sets: Accurate cardinality estimation for RDF queries with multiple joins". For more details, please check our code source and our submitted paper. Once the weight of UCG vertex is initialized, we apply Floyd-Warshall algorithm to find the possible path cover in UCG.
 
 
  * **Step 4: Query plan generation**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_4_1.png)
 
-After the path cover is found, we start the query plan generation by locating the **access point**. The **access point** is choosen by picking the edge with maximum edge weight. And it is regarded as the root node of the query plan. By recursively traverse the path, we generate our query plan in a top-down manner.
+After the path cover is found, we start the query plan generation by locating the **access point**. The **access point** is choosen by picking the edge with the maximum edge weight. And it is regarded as the root node of the query plan. By recursively traversing the path, we generate our query plan in a top-down manner.
 
 
  * **The reason why we distinguish Forward and Backward**.
-Generally Forward and Backward use the same query plan generation strategy. The only difference is Forward uses statistics in current window and backward uses the statistic of previous window to estimate the next window. 
+Generally Forward and Backward use the same query plan generation strategy. The only difference is Forward uses statistics of the current window and backward uses the statistic of previous window to estimate the next window. 
 
     + The two main drawback for the Forward is that **(1)** the system has to **cut** the query execution pipeline, which increases the overhead for job submission and job scheduling on the master node. **This overhead can be roughly explained as**:
-Spark (or other master-slave type computing framework) uses master node to submit new job and compute the optimal locality for each job (or "task"). A sequence of controlling messages will be sent to each worker node and feedback to the master node. Then the master node locally computes the optimal locality based on these feedbacks. **(2)** Since we cached intermediate results for each triple pattern, this will increase the GC pressure on master node and worker nodes. During a long time running, we observed untypical GC pause from time to time, which sharply declines the performance. In summary, Forward uses more accurate statistics, but also increases additional overhead for query plan generation.
+Spark (or other master-slave type computing framework) uses master node to submit new job and compute the optimal locality for each job (or "task"). A sequence of controlling messages will be sent to each worker node and feedback to the master node. Then the master node locally computes the optimal locality based on these feedbacks. **(2)** Since we cached intermediate results for each triple pattern, this will increase the GC pressure on master node and worker nodes. During a long time running, we observed untypical GC pauses from time to time, which sharply declines the performance. In summary, Forward uses more accurate statistics, but also increases additional overhead for query plan generation.
 
     + Backward does not includes the overhead for query plan generation. However, it uses previous statistics to estimate query plan for current window. 
 
-    + Forward and Backward are complement to each others.
+    + Forward and Backward complement each other.
 
   
 ## **Part 4. General illustration about **Stream Reasoning support** in Strider: our accepted demo paper on VLDB demo 2017 (to appear)**
 + **"Strider: An Adaptive, Inference-enabled Distributed RDF Stream Processing Engine"**  You can download here https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/strider-adaptive-inference.pdf
-  + This paper gives a more general view on Strider. It consists of the introductions on two principal features:    **Adaptive Query Processing** and **Reasoning Support**.
-  + The stream reasoning (RDFS) is already supported in Strider, we decide to release the code in our GitHub and present this part on the conference if the paper is accepted.
+  + This paper gives a more general view on Strider. It consists of the introduction on two principal features:    **Adaptive Query Processing** and **Reasoning Support**.
+  + The stream reasoning (RDFS) is already supported in Strider, and it will be released soon on github.
   + The basic idea for stream reasoning in Strider is extended from our previous work **"LiteMat: a scalable, cost-efficient inference encoding scheme for large RDF graphs"**, please check this paper here https://pdfs.semanticscholar.org/05e1/193184bb7f0cb37c483f98941d63d55503dc.pdf , published on IEEE Big Data 2015.
  
 
