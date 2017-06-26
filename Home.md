@@ -11,18 +11,18 @@
 
 
 ## **Part 1. The meaning of **"BATCH"** and **"WINDOW"** in Strider**
-* In Spark, the basic data abstraction is called RDD (Resilient Distributed Datasets), which is a distributed, fault-tolerant collection. In Spark Streaming, the streaming model is represented as **sequence of RDD**, namely DStream (Discretised Stream). I.e., DStream = Seq[RDD]. Each RDD is assigned a timestamp interval, e.g., an input DStream, and contains data form that interval:
+* In Spark, the basic data abstraction is called RDD (Resilient Distributed Datasets), which is a distributed, fault-tolerant collection. In Spark Streaming, the streaming model is represented as a **sequence of RDD**, namely DStream (Discretised Stream). I.e., DStream = Seq[RDD]. Each RDD is assigned a timestamp interval, e.g., an input DStream, and contains data form that interval:
 
         DStream = {RDD1, RDD2, RDD3}, 
         timestamp_RDD1 = [t0, t1], 
         timestamp_RDD2 = [t1, t2], 
         timestamp_RDD3 = [t2, t3].
 
-* In Strider, the **WINDOW = T_window** works as the **RANGE** keyword in C-SPARQL, it means returns a segment of DStream for the last T_window seconds (or millisecond, etc) in the buffer, i.e. T_window = t3 -t0, the system accumulates the input data stream from t0 to t3. **BATCH** defines the time interval for each RDD. If **BATCH = T_batch**, the system periodically accumulate the input data stream with a time duration of T_batch, then encapsulate all the RDDs as DStream, i.e.:
+* In Strider, the **WINDOW = T_window** works as the **RANGE** keyword in C-SPARQL, it implies to return a segment of DStream for the last T_window seconds (or millisecond, etc) in the buffer, i.e. T_window = t3 -t0, meaning the system accumulates the input data stream from t0 to t3. **BATCH** defines the time interval for each RDD. If **BATCH = T_batch**, the system periodically accumulate the input data stream with a time duration of T_batch, then encapsulates all the RDDs as DStream, i.e.:
 
         T_batch = (t1 - t0) = (t2 - t1) = (t3 - t2)
 
-* The following pictures are officially given by Spark Streaming web site http://spark.apache.org/docs/latest/streaming-programming-guide.html, which may help to illustrate the difference between the **BATCH of RDD** and the **WINDOW of DStream**.
+* The following pictures are officially given by Spark Streaming web site http://spark.apache.org/docs/latest/streaming-programming-guide.html, which may help to illustrate the difference between the **BATCH of RDD** and the **WINDOW of DStream**. See ![](https://spark.apache.org/docs/latest/streaming-programming-guide.html) for more details
 
 ![](http://spark.apache.org/docs/latest/img/streaming-dstream.png)
 ![](http://spark.apache.org/docs/latest/img/streaming-dstream-window.png)
