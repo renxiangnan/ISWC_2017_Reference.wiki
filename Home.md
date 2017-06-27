@@ -1,6 +1,6 @@
 * ## We thank all reviewers for spending their valuable time to read this page.
 
-* ## This page contains 5 parts which can be summarized as follow:
+* ## This page contains 6 parts which can be summarized as follow:
      + **Part1:** The semantics of "BATCH" and "WINDOW" in Strider.
      + **Part2:** Supported SPARQL operators in Strider.
      + **Part3:** Details on statistics gathering and query plan generation.
