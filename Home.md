@@ -92,8 +92,8 @@ Spark (or other master-slave type computing framework) uses master node to submi
 ## **5**. **A supplementary scalability evaluation**
 We added a group of scalability evaluation. Please understand that, we can only provide a rather simplistic evaluation In such a short time (besides, the deployment and tuning takes a lot of time, the given results should still have room of improvement). The involved queries are Q4, Q5, Q6, adaptive strategy is disabled, **only static optimization is considered.**   
 
-![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/Scalability_Latency.png){:height="50%" width="50%"}
-![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/Scalability_Throughput.png){:height="50%" width="50%"}
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/Scalability_Latency.png){:height="30%" width="30%"}
+![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/Scalability_Throughput.png){:height="30%" width="30%"}
 
 
 ## **6**. **Enlarged figures in the paper**
