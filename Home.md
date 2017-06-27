@@ -37,7 +37,7 @@
 * **Supported Exprs (in FILTER, PROJECTION, etc)**: 
   + LogicalAnd, LogicalOr, Bound, LogicalNot, Equals, NotEquals, GreaterThan, GreaterThanOrEqual, LessThan, LessThanOrEqual, NodeValue, ExprVar
 
-* Aggregations are about to enter the testing phase, the implementations of other operators are in progress.
+* **Aggregations** (SUM, MAX, MIN, AVG, COUNT) are about to enter the final testing phase, the implementations of other operators are in progress.
 
 
 ## **Part 3. Details on statistics gathering and query plan generation**
