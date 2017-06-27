@@ -5,7 +5,8 @@
      + **Part2:** Supported SPARQL operators in Strider.
      + **Part3:** Details on statistics gathering and query plan generation.
      + **Part4:** A general view about stream reasoning support in Strider. Our accepted paper on VLDB demo 2017 is provided.
-     + **Part5:** Some enlarged figures.
+     + **Part5:** A supplementary scalability evaluation
+     + **Part6:** Some enlarged figures.
 
 
 
@@ -87,7 +88,12 @@ Spark (or other master-slave type computing framework) uses master node to submi
   + The basic idea for stream reasoning in Strider is extended from our previous work **"LiteMat: a scalable, cost-efficient inference encoding scheme for large RDF graphs"**, please check this paper here https://pdfs.semanticscholar.org/05e1/193184bb7f0cb37c483f98941d63d55503dc.pdf , published on IEEE Big Data 2015.
  
 
-## **5**. **Enlarged figures in the paper**
+
+## **5**. **A supplementary scalability evaluation**
+We added a group of scalability evaluation. In such a short time, we can only provide a rather simplistic evaluation (besides, the deployment and tuning takes a lot of time, the given results should still have room of improvement). The involved queries are Q4, Q5, Q6, adaptive strategy is disabled, **only static optimization is considered.**   
+
+
+## **6**. **Enlarged figures in the paper**
 * **Strider Architecture:** 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/Strider.png)
 
