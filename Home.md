@@ -61,8 +61,7 @@ tp_i. The cardinality Card(tp_i) and the already-computed intermediate result of
  * **Step 3: Edge weight initialization and path cover finding in UCG**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_3_1.png)
 
-   + Once the weight of each vertex is initialized, the weight of each edge is infered from its two vertices. The idea to estimate the selectivty of each edge is inspired by these two papers: (1) "Scalable Join Processing on Very Large RDF Graphs" and (2) "Characteristic sets: Accurate cardinality estimation for RDF queries with multiple joins". For more details, please check our code source and our submitted paper. Once the weight of UCG vertex is initialized, we apply Floyd-Warshall algorithm to find the possible path cover in UCG.
-
+   + Once the weight of each vertex is initialized, the weight of each edge is inferred from its two vertices. The idea to estimate the selectivity of each edge is inspired by these two papers: (1) "Scalable Join Processing on Very Large RDF Graphs" and (2) "Characteristic sets: Accurate cardinality estimation for RDF queries with multiple joins". For more details, please check our code source and our submitted paper. Once the weight of UCG vertices is initialized, we apply the Floyd-Warshall algorithm to find the possible path cover in UCG.
 
  * **Step 4: Query plan generation**.
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/fig_4_1.png)
