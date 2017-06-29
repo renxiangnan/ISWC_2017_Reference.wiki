@@ -1,4 +1,5 @@
 * ## We thank all reviewers for spending their valuable time to read this page.
+* ## Some additional answers for REVIEWER 2 are also added.
 
 * ## This page contains 6 parts which can be summarized as follow:
      + **Part1:** The semantics of "BATCH" and "WINDOW" in Strider.
