@@ -8,7 +8,7 @@
      + **Part4:** A general view about stream reasoning support in Strider. Our accepted paper on VLDB demo 2017 is provided.
      + **Part5:** A supplementary scalability evaluation
      + **Part6:** Some enlarged figures.
-     + **Additional Answer for REVIEWER 2: Some overhead details**.
+     + **Additional Answers for REVIEWER 2: Some overhead details**.
  
 
 
@@ -117,6 +117,6 @@ We added a group of scalability evaluation. Please understand that, we can only 
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/5.png)
 
 
-## **Additional Answer for REVIEWER 2: Some overhead details**
+## **Additional Answers for REVIEWER 2: Some overhead details**
   + **Conversion of RDD to DataFrame**: After some tuning work (e.g. we deactivated some unnecessary Spark logs)we can achieve this process to [80ms, 120ms] for 1M triples. 
   + **The stream rate monitoring overhead**: **This is almost a non-cost operation (0.02 - 0.07 ms)**. This is beneficed from the DIRECT APPROACH https://spark.apache.org/docs/latest/streaming-kafka-0-8-integration.html . Sine the data temporally stored in Kafka is already RDD (i.e. KafkaRDD more precisely). To get the stream rate, the system just returns the offset of the head and the tail of message queue. This operation costs O(1).
