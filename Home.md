@@ -7,7 +7,8 @@
      + **Part4:** A general view about stream reasoning support in Strider. Our accepted paper on VLDB demo 2017 is provided.
      + **Part5:** A supplementary scalability evaluation
      + **Part6:** Some enlarged figures.
-
+     + **Additional Answer for REVIEWER 2: Some overhead details**.
+ 
 
 
 
@@ -113,3 +114,6 @@ We added a group of scalability evaluation. Please understand that, we can only 
 
 * **Figure 8:**
 ![](https://github.com/renxiangnan/ISWC_2017_Reference/blob/master/docs/figures/5.png)
+
+
+## **Additional Answer for REVIEWER 2: Some overhead details**
